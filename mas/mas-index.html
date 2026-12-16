@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth" data-default="burgundy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Undangan Purna Siswa & Pentas Seni | MAS Ibadurrahman</title>
+  <meta name="description" content="Undangan Digital Resmi Purna Siswa Kelas XII & Pentas Seni Tahun Ajaran 2026/2027 MAS Ibadurrahman Cihateup, Rajapolah, Tasikmalaya." />
+
+  <!-- Anti-Flicker: Default Royal Burgundy khas MAS, Sinkron dengan Portal Utama -->
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('ypi_selected_theme');
+      const defaultTheme = document.documentElement.getAttribute('data-default') || 'burgundy';
+      document.documentElement.setAttribute('data-tema', savedTheme || defaultTheme);
+    })();
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Canvas Confetti (Bumbu Rahasia: Efek Perayaan saat Sampul Dibuka) -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Cormorant Garamond"', 'serif'],
+            arabic: ['"Amiri"', 'serif'],
+          },
+          colors: {
+            burgundyDeep: 'var(--bg-deep)',
+            burgundyBase: 'var(--bg-base)',
+            burgundyCard: 'var(--bg-card)',
+            wineAccent: 'var(--bg-accent)',
+            roseSoft: 'var(--accent-soft)',
+            champagne: 'var(--text-light)',
+            antiqueGold: 'var(--accent-main)',
+            bronzeGold: 'var(--accent-muted)',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* =========================================================
+       SISTEM 5 TEMA PROFESIONAL (DEFAULT KHAS MAS: BURGUNDY)
+       ========================================================= */
+    
+    /* 1. Royal Burgundy & Gold (Default Khas MAS - Wisuda Megah) */
+    :root, [data-tema="burgundy"] {
+      --bg-deep: #1A050A;
+      --bg-base: #280810;
+      --bg-card: #360C17;
+      --bg-accent: #591627;
+      --bg-glow: rgba(136, 28, 56, 0.36);
+      --text-light: #F7E7CE;
+      --accent-main: #D4AF37;
+      --accent-soft: #F3B3C2;
+      --accent-muted: #AA7C11;
+      --ember-rgb: 212, 175, 55;
+    }
+
+    /* 2. Royal Navy & Silver */
+    [data-tema="navy"] {
+      --bg-deep: #0B1726;
+      --bg-base: #12243A;
+      --bg-card: #19324F;
+      --bg-accent: #5B84B1;
+      --bg-glow: rgba(91, 132, 177, 0.28);
+      --text-light: #F1F5F9;
+      --accent-main: #CBD5E1;
+      --accent-soft: #8FB3D9;
+      --accent-muted: #94A3B8;
+      --ember-rgb: 203, 213, 225;
+    }
+
+    /* 3. Emerald Sage & Champagne */
+    [data-tema="emerald"] {
+      --bg-deep: #041711;
+      --bg-base: #08241B;
+      --bg-card: #0E3428;
+      --bg-accent: #2D6A56;
+      --bg-glow: rgba(16, 185, 129, 0.24);
+      --text-light: #FAF0DC;
+      --accent-main: #E6C68A;
+      --accent-soft: #9ED5C0;
+      --accent-muted: #B5924C;
+      --ember-rgb: 230, 198, 138;
+    }
+
+    /* 4. Midnight Plum & Rose Gold */
+    [data-tema="plum"] {
+      --bg-deep: #12071E;
+      --bg-base: #1C0D2E;
+      --bg-card: #281440;
+      --bg-accent: #5C328F;
+      --bg-glow: rgba(147, 51, 234, 0.25);
+      --text-light: #F8E8EE;
+      --accent-main: #E8B4B8;
+      --accent-soft: #D8B4FE;
+      --accent-muted: #B87D82;
+      --ember-rgb: 232, 180, 184;
+    }
+
+    /* 5. Obsidian Gold */
+    [data-tema="obsidian"] {
+      --bg-deep: #0A0B0D;
+      --bg-base: #121418;
+      --bg-card: #1A1D23;
+      --bg-accent: #3A3F4B;
+      --bg-glow: rgba(212, 175, 55, 0.18);
+      --text-light: #F3F4F6;
+      --accent-main: #E5C158;
+      --accent-soft: #D1D5DB;
+      --accent-muted: #A88628;
+      --ember-rgb: 229, 193, 88;
+    }
+
+    body, section, header, nav, footer, .theme-smooth {
+      transition: background-color 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.45s ease,
+                  color 0.45s ease;
+    }
+
+    /* Pola Geometris Royal Burgundy Dinamis */
+    .royal-pattern {
+      background-color: var(--bg-deep);
+      background-image:
+        radial-gradient(circle at 50% 0%, var(--bg-glow), transparent 65%),
+        radial-gradient(rgba(var(--ember-rgb), 0.13) 1px, transparent 1px),
+        radial-gradient(rgba(255, 255, 255, 0.04) 1px, var(--bg-deep) 1px);
+      background-size: 100% 100%, 36px 36px, 36px 36px;
+      background-position: 0 0, 0 0, 18px 18px;
+    }
+
+    /* Gradasi Teks Emas Berkilau */
+    .text-gold-gradient {
+      background: linear-gradient(90deg, var(--accent-muted) 0%, #FFF7E0 45%, var(--accent-main) 75%, var(--accent-muted) 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmer 4s linear infinite;
+    }
+
+    @keyframes shimmer {
+      0% { background-position: 200% center; }
+      100% { background-position: -200% center; }
+    }
+
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+
+    /* Equalizer 3 Batang untuk Musik */
+    @keyframes eqDance {
+      0%, 100% { height: 4px; }
+      50% { height: 14px; }
+    }
+    .eq-bar {
+      width: 2.5px;
+      height: 4px;
+      background-color: var(--accent-main);
+      border-radius: 999px;
+      transition: height 0.2s ease;
+    }
+    .eq-playing .eq-bar:nth-child(1) { animation: eqDance 0.65s ease-in-out infinite; }
+    .eq-playing .eq-bar:nth-child(2) { animation: eqDance 0.45s ease-in-out infinite 0.15s; }
+    .eq-playing .eq-bar:nth-child(3) { animation: eqDance 0.75s ease-in-out infinite 0.3s; }
+
+    .animate-spin-slow { animation: spinSlow 9s linear infinite; }
+    .animate-float-slow { animation: floatSlow 4.5s ease-in-out infinite; }
+
+    /* BUMBU RAHASIA KHUSUS MAS: TIRAI SUTRA TERBELAH (SPLIT CURTAIN REVEAL) */
+    #cover-gate {
+      height: 100vh;
+      height: 100dvh;
+      transition: opacity 0.9s ease;
+    }
+    .curtain-panel {
+      transition: transform 1.05s cubic-bezier(0.77, 0, 0.175, 1);
+    }
+    #cover-gate.opened .curtain-left {
+      transform: translateX(-100%);
+    }
+    #cover-gate.opened .curtain-right {
+      transform: translateX(100%);
+    }
+    #cover-gate.opened .cover-content {
+      opacity: 0;
+      transform: scale(0.94);
+      transition: opacity 0.45s ease, transform 0.45s ease;
+    }
+    #cover-gate.opened {
+      pointer-events: none;
+    }
+
+    .cover-arabic { font-size: clamp(1.35rem, 6vw, 2.25rem); line-height: 1.5; }
+    .cover-title { font-size: clamp(1.85rem, 7.5vw, 3.4rem); line-height: 1.15; }
+    .hero-arabic { font-size: clamp(1.2rem, 5.2vw, 2rem); line-height: 1.5; }
+    .hero-title { font-size: clamp(1.75rem, 7vw, 3rem); line-height: 1.18; }
+
+    /* Kilau Kaca (Glass Sheen) */
+    .glass-card {
+      position: relative;
+      overflow: hidden;
+    }
+    .glass-card::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -130%;
+      width: 55%;
+      height: 100%;
+      background: linear-gradient(105deg, transparent 20%, rgba(255, 255, 255, 0.06) 50%, transparent 80%);
+      transform: skewX(-20deg);
+      transition: left 0.8s ease;
+      pointer-events: none;
+    }
+    .glass-card:hover::after { left: 145%; }
+
+    /* Scroll Reveal */
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom Scrollbar Galeri */
+    .horizontal-gallery::-webkit-scrollbar { height: 6px; }
+    .horizontal-gallery::-webkit-scrollbar-track { background: rgba(26, 5, 10, 0.6); border-radius: 999px; }
+    .horizontal-gallery::-webkit-scrollbar-thumb { background: var(--bg-accent); border-radius: 999px; }
+    .horizontal-gallery::-webkit-scrollbar-thumb:hover { background: var(--accent-main); }
+  </style>
+</head>
+<body id="main-body" class="royal-pattern text-stone-100 min-h-screen overflow-hidden selection:bg-antiqueGold selection:text-burgundyDeep relative">
+
+  <!-- Canvas Debu Emas & Bintang Jatuh (Bumbu Rahasia MAS) -->
+  <canvas id="royal-canvas" class="fixed inset-0 pointer-events-none z-0 opacity-85"></canvas>
+
+  <!-- GANTI_AUDIO_MP3: Masukkan path file musik latar (misal: ../assets/audio/musik-mas.mp3) -->
+  <audio id="bg-music" loop preload="auto">
+    <source src="../assets/audio/musik-mas.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- ==================== 1. GERBANG SAMPUL TIRAI TERBELAH ==================== -->
+  <section id="cover-gate" class="fixed inset-0 z-50 flex flex-col justify-between items-center text-center px-5 py-6 sm:py-10 overflow-hidden">
+    <!-- Panel Tirai Kiri & Kanan (Terbelah saat dibuka) -->
+    <div class="curtain-panel curtain-left fixed inset-y-0 left-0 w-1/2 royal-pattern border-r border-antiqueGold/25 shadow-[10px_0_40px_rgba(0,0,0,0.85)] z-0"></div>
+    <div class="curtain-panel curtain-right fixed inset-y-0 right-0 w-1/2 royal-pattern border-l border-antiqueGold/25 shadow-[-10px_0_40px_rgba(0,0,0,0.85)] z-0"></div>
+
+    <!-- Glow Cahaya di Tengah Tirai -->
+    <div class="cover-content absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[320px] sm:w-[460px] h-[320px] sm:h-[460px] bg-wineAccent/35 blur-[115px] rounded-full pointer-events-none z-0"></div>
+
+    <!-- Bagian Atas Sampul -->
+    <div class="cover-content relative z-10 w-full max-w-md pt-2">
+      <p class="font-arabic cover-arabic text-antiqueGold mb-2 animate-float-slow">
+        بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم
+      </p>
+      <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full border border-antiqueGold/40 bg-wineAccent/35 text-champagne text-[10px] sm:text-xs font-semibold tracking-widest uppercase shadow-md">
+        <i data-lucide="crown" class="w-3 h-3 text-antiqueGold"></i>
+        <span>Purna Siswa & Pentas Seni • TA 2026/2027</span>
+      </div>
+    </div>
+
+    <!-- Bagian Tengah Sampul -->
+    <div class="cover-content relative z-10 w-full max-w-md my-auto py-3 flex flex-col items-center">
+      <!-- Bingkai Emblem MAS -->
+      <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-gradient-to-b from-burgundyCard to-burgundyDeep border-2 border-antiqueGold/60 shadow-[0_0_40px_rgba(212,175,55,0.3)] flex items-center justify-center mb-5 relative">
+        <div class="absolute inset-1.5 rounded-full border border-dashed border-antiqueGold/40 animate-spin-slow"></div>
+        <i data-lucide="graduation-cap" class="w-8 h-8 sm:w-10 sm:h-10 text-champagne"></i>
+      </div>
+
+      <span class="text-[11px] uppercase tracking-[0.25em] text-roseSoft font-semibold block mb-1.5">
+        Yayasan Pendidikan Ibadurrahman
+      </span>
+      <h1 class="font-serif cover-title font-bold text-white mb-2.5">
+        MAS <span class="text-gold-gradient italic">Ibadurrahman</span>
+      </h1>
+      <p class="text-[11px] sm:text-xs text-stone-300/85 tracking-wide max-w-xs mx-auto">
+        Kp. Cihateup RT.004/RW.003, Desa Sukanagalih, Kec. Rajapolah
+      </p>
+    </div>
+
+    <!-- Bagian Bawah Sampul -->
+    <div class="cover-content relative z-10 w-full max-w-xs pb-2">
+      <button onclick="openInvitation()" class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-antiqueGold via-amber-200 to-antiqueGold hover:brightness-105 active:scale-95 text-burgundyDeep font-bold text-sm shadow-xl shadow-black/50 flex items-center justify-center gap-2 transition-all">
+        <i data-lucide="mail-open" class="w-4 h-4 text-burgundyDeep"></i>
+        <span>Buka Undangan</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ==================== TOP READING PROGRESS BAR ==================== -->
+  <div class="fixed top-0 left-0 right-0 h-[3px] z-40 bg-transparent pointer-events-none">
+    <div id="reading-progress" class="h-full w-0 bg-gradient-to-r from-roseSoft via-amber-200 to-antiqueGold shadow-[0_0_10px_rgba(212,175,55,0.8)] transition-[width] duration-150"></div>
+  </div>
+
+  <!-- ==================== NAVBAR ATAS DENGAN EQUALIZER ==================== -->
+  <header class="sticky top-0 z-30 border-b border-antiqueGold/25 bg-burgundyDeep/85 backdrop-blur-md">
+    <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+      <a href="../index.html" class="inline-flex items-center gap-1.5 text-xs font-medium text-champagne hover:text-white bg-white/5 hover:bg-white/10 px-3 py-1.5 rounded-lg border border-antiqueGold/25 transition-colors">
+        <i data-lucide="arrow-left" class="w-3.5 h-3.5 text-roseSoft"></i>
+        <span>Portal Utama</span>
+      </a>
+
+      <div class="flex items-center gap-2.5">
+        <!-- Tombol Musik dengan Equalizer 3 Batang -->
+        <button id="music-toggle" onclick="toggleMusic()" aria-label="Putar atau Jeda Musik" title="Putar/Jeda Musik Latar" class="h-8 px-2.5 rounded-lg bg-burgundyCard/90 border border-antiqueGold/35 text-champagne flex items-center gap-2 hover:bg-wineAccent/40 transition-colors">
+          <div id="eq-container" class="flex items-end gap-[2px] h-3.5">
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+          </div>
+          <span id="music-status-text" class="text-[10px] font-semibold tracking-wide text-antiqueGold">Musik</span>
+        </button>
+
+        <div class="text-right">
+          <span class="text-[10px] uppercase tracking-widest text-roseSoft font-bold block">Jenjang 03 • MAS</span>
+          <span class="text-[10px] text-stone-300/80 block">Cihateup, Rajapolah</span>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- ==================== KONTEN UTAMA UNDANGAN ==================== -->
+  <main class="max-w-3xl mx-auto px-4 pt-8 pb-24 space-y-10 relative z-10">
+
+    <!-- 2. HERO & MUQADDIMAH -->
+    <section class="reveal-section glass-card text-center bg-burgundyCard/85 border border-antiqueGold/30 rounded-3xl p-6 sm:p-9 shadow-2xl backdrop-blur-sm">
+      <p class="font-arabic hero-arabic text-antiqueGold mb-3 whitespace-nowrap">
+        السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ
+      </p>
+
+      <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-wineAccent/40 border border-antiqueGold/35 text-champagne text-[11px] font-medium mb-4">
+        <i data-lucide="graduation-cap" class="w-3.5 h-3.5 text-antiqueGold"></i>
+        <span>Purna Siswa Kelas XII & Pentas Seni • TA 2026/2027</span>
+      </div>
+
+      <h2 class="font-serif hero-title font-bold text-white mb-4">
+        Menyongsong Masa Depan dengan <span class="text-gold-gradient italic">Ilmu, Iman & Pengabdian</span>
+      </h2>
+
+      <p class="text-xs sm:text-sm text-stone-200/90 leading-relaxed max-w-xl mx-auto">
+        Dengan memohon rahmat dan ridho Allah SWT, kami mengundang Bapak/Ibu Orang Tua/Wali Siswa beserta segenap tamu undangan untuk hadir dan memberikan doa restu pada acara <strong class="text-white">Purna Siswa Kelas XII & Pentas Seni Tahun Ajaran 2026/2027 MAS Ibadurrahman</strong>.
+      </p>
+    </section>
+
+    <!-- BUMBU RAHASIA: KARTU IKRAR & PESAN PURNA SISWA (INTERACTIVE SLIDER) -->
+    <section class="reveal-section glass-card bg-gradient-to-br from-burgundyCard/90 to-burgundyBase/90 border border-antiqueGold/35 rounded-3xl p-6 sm:p-8 shadow-xl text-center">
+      <div class="inline-flex items-center gap-1.5 text-[10px] uppercase tracking-[0.22em] text-roseSoft font-bold mb-3">
+        <i data-lucide="award" class="w-3.5 h-3.5 text-antiqueGold"></i>
+        <span>Ikrar & Pesan Purna Siswa Kelas XII</span>
+      </div>
+
+      <div id="quote-box" class="min-h-[96px] sm:min-h-[84px] flex flex-col justify-center items-center transition-opacity duration-300">
+        <p id="quote-text" class="font-serif italic text-base sm:text-xl text-champagne leading-relaxed max-w-xl">
+          "Melangkah keluar dari gerbang MAS Ibadurrahman bukanlah akhir perjalanan, melainkan awal pengabdian nyata kami bagi agama, bangsa, dan umat."
+        </p>
+        <span id="quote-author" class="text-[11px] text-antiqueGold font-semibold tracking-wider mt-3">
+          — Perwakilan Purna Siswa Kelas XII MAS Ibadurrahman
+        </span>
+      </div>
+
+      <div class="flex items-center justify-center gap-3 mt-5">
+        <button onclick="changeQuote(-1)" aria-label="Pesan Sebelumnya" class="w-8 h-8 rounded-full bg-burgundyDeep/85 hover:bg-wineAccent/50 border border-antiqueGold/35 text-champagne flex items-center justify-center transition">
+          <i data-lucide="chevron-left" class="w-4 h-4"></i>
+        </button>
+        <div id="quote-dots" class="flex items-center gap-1.5">
+          <span class="w-4 h-1.5 rounded-full bg-antiqueGold transition-all"></span>
+          <span class="w-1.5 h-1.5 rounded-full bg-antiqueGold/30 transition-all"></span>
+          <span class="w-1.5 h-1.5 rounded-full bg-antiqueGold/30 transition-all"></span>
+        </div>
+        <button onclick="changeQuote(1)" aria-label="Pesan Berikutnya" class="w-8 h-8 rounded-full bg-burgundyDeep/85 hover:bg-wineAccent/50 border border-antiqueGold/35 text-champagne flex items-center justify-center transition">
+          <i data-lucide="chevron-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- 3. HITUNG MUNDUR & WAKTU PELAKSANAAN -->
+    <section id="jadwal" class="reveal-section glass-card scroll-mt-16 bg-burgundyCard/85 border border-antiqueGold/30 rounded-3xl p-6 sm:p-8 shadow-xl">
+      <div class="text-center mb-6">
+        <span class="text-[11px] uppercase tracking-[0.2em] text-roseSoft font-semibold">Menuju Hari Bahagia</span>
+        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">Waktu & Tempat Acara</h3>
+      </div>
+
+      <!-- GANTI_TANGGAL_COUNTDOWN -->
+      <div id="countdown-box" data-target="2027-06-19T08:00:00+07:00" class="grid grid-cols-4 gap-2 sm:gap-4 max-w-md mx-auto mb-6">
+        <div class="bg-burgundyDeep/90 border border-antiqueGold/30 rounded-2xl py-3 px-2 text-center">
+          <span id="cd-days" class="font-serif text-2xl sm:text-3xl font-bold text-champagne block leading-none">00</span>
+          <span class="text-[10px] uppercase tracking-wider text-stone-400 mt-1 block">Hari</span>
+        </div>
+        <div class="bg-burgundyDeep/90 border border-antiqueGold/30 rounded-2xl py-3 px-2 text-center">
+          <span id="cd-hours" class="font-serif text-2xl sm:text-3xl font-bold text-champagne block leading-none">00</span>
+          <span class="text-[10px] uppercase tracking-wider text-stone-400 mt-1 block">Jam</span>
+        </div>
+        <div class="bg-burgundyDeep/90 border border-antiqueGold/30 rounded-2xl py-3 px-2 text-center">
+          <span id="cd-minutes" class="font-serif text-2xl sm:text-3xl font-bold text-champagne block leading-none">00</span>
+          <span class="text-[10px] uppercase tracking-wider text-stone-400 mt-1 block">Menit</span>
+        </div>
+        <div class="bg-burgundyDeep/90 border border-antiqueGold/30 rounded-2xl py-3 px-2 text-center">
+          <span id="cd-seconds" class="font-serif text-2xl sm:text-3xl font-bold text-antiqueGold block leading-none">00</span>
+          <span class="text-[10px] uppercase tracking-wider text-stone-400 mt-1 block">Detik</span>
+        </div>
+      </div>
+
+      <!-- Kartu Detail Hari & Tempat -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-5">
+        <div class="bg-burgundyDeep/75 border border-antiqueGold/20 rounded-2xl p-4 flex items-start gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-wineAccent/40 border border-antiqueGold/35 flex items-center justify-center text-antiqueGold shrink-0">
+            <i data-lucide="calendar-days" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-roseSoft font-semibold block">Hari & Tanggal</span>
+            <p class="text-sm sm:text-base font-bold text-white mt-0.5">Sabtu, 19 Juni 2027</p>
+            <p class="text-xs text-stone-400 mt-0.5">Pukul 08.00 WIB – Selesai</p>
+          </div>
+        </div>
+
+        <div class="bg-burgundyDeep/75 border border-antiqueGold/20 rounded-2xl p-4 flex items-start gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-wineAccent/40 border border-antiqueGold/35 flex items-center justify-center text-antiqueGold shrink-0">
+            <i data-lucide="map-pin" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-roseSoft font-semibold block">Lokasi Acara</span>
+            <p class="text-sm sm:text-base font-bold text-white mt-0.5">Lapangan Ibadurrahman</p>
+            <p class="text-xs text-stone-400 mt-0.5">Kp. Cihateup, Sukanagalih, Rajapolah</p>
+          </div>
+        </div>
+      </div>
+
+      <button onclick="downloadCalendar()" class="w-full py-3 px-4 rounded-xl bg-white/5 hover:bg-white/10 border border-antiqueGold/35 text-champagne text-xs font-semibold flex items-center justify-center gap-2 transition-colors">
+        <i data-lucide="calendar-plus" class="w-4 h-4 text-antiqueGold"></i>
+        <span>Simpan Jadwal ke Kalender HP</span>
+      </button>
+    </section>
+    <!-- 4. SUSUNAN ACARA (RUNDOWN) -->
+    <section id="rundown" class="reveal-section glass-card scroll-mt-16 bg-burgundyCard/85 border border-antiqueGold/30 rounded-3xl p-6 sm:p-8 shadow-xl">
+      <div class="flex items-center justify-between mb-6">
+        <div>
+          <span class="text-[11px] uppercase tracking-[0.2em] text-roseSoft font-semibold">Susunan Kegiatan</span>
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-0.5">Rundown Acara</h3>
+        </div>
+        <span class="px-3 py-1 rounded-full text-[11px] font-semibold bg-wineAccent/40 text-champagne border border-antiqueGold/35">
+          08.00 WIB
+        </span>
+      </div>
+
+      <div class="space-y-3.5 relative before:absolute before:left-4 before:top-2 before:bottom-2 before:w-0.5 before:bg-antiqueGold/30">
+        <div class="relative pl-10">
+          <span class="absolute left-2.5 top-1.5 w-3.5 h-3.5 rounded-full bg-antiqueGold border-4 border-burgundyDeep"></span>
+          <div class="bg-burgundyDeep/75 border border-antiqueGold/20 rounded-2xl p-4">
+            <span class="text-[11px] font-bold text-roseSoft">08.00 – 08.30 WIB</span>
+            <h4 class="text-sm font-bold text-white mt-0.5">Pembukaan & Pembacaan Ayat Suci Al-Qur'an</h4>
+          </div>
+        </div>
+
+        <div class="relative pl-10">
+          <span class="absolute left-2.5 top-1.5 w-3.5 h-3.5 rounded-full bg-antiqueGold border-4 border-burgundyDeep"></span>
+          <div class="bg-burgundyDeep/75 border border-antiqueGold/20 rounded-2xl p-4">
+            <span class="text-[11px] font-bold text-roseSoft">08.30 – 09.30 WIB</span>
+            <h4 class="text-sm font-bold text-white mt-0.5">Sambutan-Sambutan</h4>
+            <p class="text-xs text-stone-400 mt-1">Ketua Panitia, Kepala Madrasah Aliyah, dan Ketua Yayasan Pendidikan Ibadurrahman.</p>
+          </div>
+        </div>
+
+        <div class="relative pl-10">
+          <span class="absolute left-2.5 top-1.5 w-3.5 h-3.5 rounded-full bg-antiqueGold border-4 border-burgundyDeep"></span>
+          <div class="bg-burgundyDeep/75 border border-antiqueGold/20 rounded-2xl p-4">
+            <span class="text-[11px] font-bold text-roseSoft">09.30 – 11.00 WIB</span>
+            <h4 class="text-sm font-bold text-white mt-0.5">Prosesi Pengalungan Medali Purna Siswa Kelas XII</h4>
+            <p class="text-xs text-stone-400 mt-1">Prosesi wisuda resmi purna siswa MAS Ibadurrahman angkatan 2026/2027.</p>
+          </div>
+        </div>
+
+        <div class="relative pl-10">
+          <span class="absolute left-2.5 top-1.5 w-3.5 h-3.5 rounded-full bg-antiqueGold border-4 border-burgundyDeep"></span>
+          <div class="bg-burgundyDeep/75 border border-antiqueGold/20 rounded-2xl p-4">
+            <span class="text-[11px] font-bold text-roseSoft">11.00 – 12.00 WIB</span>
+            <h4 class="text-sm font-bold text-white mt-0.5">Anugerah Lulusan Terbaik & Siswa Berprestasi</h4>
+          </div>
+        </div>
+
+        <div class="relative pl-10">
+          <span class="absolute left-2.5 top-1.5 w-3.5 h-3.5 rounded-full bg-wineAccent border-4 border-burgundyDeep"></span>
+          <div class="bg-burgundyDeep/75 border border-antiqueGold/20 rounded-2xl p-4">
+            <span class="text-[11px] font-bold text-roseSoft">12.00 – 13.00 WIB</span>
+            <h4 class="text-sm font-bold text-white mt-0.5">Istirahat & Sholat Dzuhur Berjamaah</h4>
+          </div>
+        </div>
+
+        <div class="relative pl-10">
+          <span class="absolute left-2.5 top-1.5 w-3.5 h-3.5 rounded-full bg-white border-4 border-burgundyDeep"></span>
+          <div class="bg-burgundyDeep/75 border border-antiqueGold/20 rounded-2xl p-4">
+            <span class="text-[11px] font-bold text-champagne">13.00 WIB – Selesai</span>
+            <h4 class="text-sm font-bold text-white mt-0.5">Kreasi Seni, Pidato Perpisahan & Doa Penutup</h4>
+            <p class="text-xs text-stone-400 mt-1">Penampilan Hadroh, Dramatisasi Puisi, Paduan Suara Purna Siswa MAS & Doa Penutup.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. HORIZONTAL SCROLL GALLERY (DENGAN FITUR LIGHTBOX ZOOM) -->
+    <section id="galeri" class="reveal-section glass-card scroll-mt-16 bg-burgundyCard/85 border border-antiqueGold/30 rounded-3xl p-6 sm:p-8 shadow-xl">
+      <div class="flex items-end justify-between mb-5">
+        <div>
+          <span class="text-[11px] uppercase tracking-[0.2em] text-roseSoft font-semibold">Memori Purna Siswa</span>
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-0.5">Galeri Foto MAS</h3>
+        </div>
+        <span class="text-[11px] text-stone-300/80 flex items-center gap-1">
+          <span>Geser / Ketuk</span>
+          <i data-lucide="maximize-2" class="w-3.5 h-3.5 text-antiqueGold"></i>
+        </span>
+      </div>
+
+      <!-- Horizontal Scroll Container -->
+      <div class="horizontal-gallery flex gap-4 overflow-x-auto pb-4 snap-x snap-mandatory scroll-smooth">
+        <!-- GANTI_FOTO_1 -->
+        <div onclick="openLightbox(this)" class="cursor-pointer group relative min-w-[240px] sm:min-w-[280px] aspect-[4/3] rounded-2xl overflow-hidden border border-antiqueGold/30 bg-burgundyDeep snap-center shrink-0">
+          <img src="../assets/mas-1.jpg" onerror="this.src='https://unsplash.com'" alt="Wisuda Purna Siswa Kelas XII MAS" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-burgundyDeep/95 via-burgundyDeep/50 to-transparent p-3.5 flex items-center justify-between">
+            <p class="text-xs font-semibold text-champagne">Prosesi Wisuda Kelas XII</p>
+            <i data-lucide="zoom-in" class="w-4 h-4 text-antiqueGold opacity-80"></i>
+          </div>
+        </div>
+
+        <!-- GANTI_FOTO_2 -->
+        <div onclick="openLightbox(this)" class="cursor-pointer group relative min-w-[240px] sm:min-w-[280px] aspect-[4/3] rounded-2xl overflow-hidden border border-antiqueGold/30 bg-burgundyDeep snap-center shrink-0">
+          <img src="../assets/mas-2.jpg" onerror="this.src='https://unsplash.com'" alt="Pentas Seni & Kreasi MAS" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-burgundyDeep/95 via-burgundyDeep/50 to-transparent p-3.5 flex items-center justify-between">
+            <p class="text-xs font-semibold text-champagne">Pentas Seni & Kreasi Siswa</p>
+            <i data-lucide="zoom-in" class="w-4 h-4 text-antiqueGold opacity-80"></i>
+          </div>
+        </div>
+
+        <!-- GANTI_FOTO_3 -->
+        <div onclick="openLightbox(this)" class="cursor-pointer group relative min-w-[240px] sm:min-w-[280px] aspect-[4/3] rounded-2xl overflow-hidden border border-antiqueGold/30 bg-burgundyDeep snap-center shrink-0">
+          <img src="../assets/mas-3.jpg" onerror="this.src='https://unsplash.com'" alt="Anugerah Lulusan Terbaik MAS" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-burgundyDeep/95 via-burgundyDeep/50 to-transparent p-3.5 flex items-center justify-between">
+            <p class="text-xs font-semibold text-champagne">Anugerah Lulusan Terbaik</p>
+            <i data-lucide="zoom-in" class="w-4 h-4 text-antiqueGold opacity-80"></i>
+          </div>
+        </div>
+
+        <!-- GANTI_FOTO_4 -->
+        <div onclick="openLightbox(this)" class="cursor-pointer group relative min-w-[240px] sm:min-w-[280px] aspect-[4/3] rounded-2xl overflow-hidden border border-antiqueGold/30 bg-burgundyDeep snap-center shrink-0">
+          <img src="../assets/mas-4.jpg" onerror="this.src='https://unsplash.com'" alt="Kenangan Angkatan MAS" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-burgundyDeep/95 via-burgundyDeep/50 to-transparent p-3.5 flex items-center justify-between">
+            <p class="text-xs font-semibold text-champagne">Kenangan Angkatan MAS</p>
+            <i data-lucide="zoom-in" class="w-4 h-4 text-antiqueGold opacity-80"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 6. PETA LOKASI ACARA -->
+    <section id="lokasi" class="reveal-section glass-card scroll-mt-16 bg-burgundyCard/85 border border-antiqueGold/30 rounded-3xl p-6 sm:p-8 shadow-xl">
+      <div class="text-center mb-5">
+        <span class="text-[11px] uppercase tracking-[0.2em] text-roseSoft font-semibold">Petunjuk Arah</span>
+        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">Lokasi Panggung Acara</h3>
+        <p class="text-xs text-stone-300 mt-1.5">
+          Lapangan Yayasan Pendidikan Ibadurrahman Cihateup • Kp. Cihateup, RT.004/RW.003, Desa Sukanagalih, Kec. Rajapolah, Kab. Tasikmalaya
+        </p>
+      </div>
+
+      <!-- GANTI_EMBED_GMAPS -->
+      <div class="w-full h-56 sm:h-64 rounded-2xl overflow-hidden border border-antiqueGold/35 mb-4 bg-burgundyDeep">
+        <iframe
+          src="https://google.com"
+          width="100%"
+          height="100%"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+      <!-- GANTI_LINK_GMAPS -->
+      <a href="https://google.com" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-antiqueGold via-amber-200 to-antiqueGold hover:brightness-105 text-burgundyDeep font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg shadow-black/35 transition-all">
+        <i data-lucide="navigation" class="w-4 h-4"></i>
+        <span>Buka Petunjuk Arah di Google Maps</span>
+      </a>
+    </section>
+
+    <!-- 7. PENUTUP & BAGIKAN UNIVERSAL KE WHATSAPP -->
+    <section id="penutup" class="reveal-section glass-card scroll-mt-16 bg-burgundyCard/85 border border-antiqueGold/30 rounded-3xl p-6 sm:p-8 shadow-xl text-center">
+      <p class="text-xs sm:text-sm text-stone-200/90 leading-relaxed max-w-xl mx-auto mb-4">
+        Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memeriahkan acara serta memberikan doa restu bagi putra-putri purna siswa <strong class="text-white">MAS Ibadurrahman</strong>.
+      </p>
+
+      <p class="font-arabic text-xl sm:text-2xl text-antiqueGold mb-6 whitespace-nowrap">
+        وَالسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ
+      </p>
+
+      <div class="border-t border-antiqueGold/20 pt-5 flex flex-col items-center gap-3">
+        <span class="text-[11px] uppercase tracking-widest text-stone-400">Keluarga Besar & Panitia Purna Siswa</span>
+        <strong class="font-serif text-xl sm:text-2xl text-champagne">MAS Ibadurrahman • Yayasan Pendidikan Ibadurrahman</strong>
+
+        <!-- Ikon Bagikan WA Universal -->
+        <button onclick="shareToWhatsApp()" aria-label="Bagikan ke WhatsApp" title="Bagikan ke WhatsApp" class="mt-2 w-12 h-12 rounded-full bg-[#25D366] hover:brightness-110 active:scale-95 text-burgundyDeep shadow-lg shadow-[#25D366]/25 flex items-center justify-center transition-all">
+          <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.74 1.46h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.41zM12.08 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 0 1 2.89 7c0 5.46-4.44 9.89-9.88 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Colophon / Persembahan Alumni untuk Guru -->
+  <footer class="reveal-section max-w-md mx-auto -mt-12 pt-6 pb-28 px-7 text-center relative z-10">
+    <div class="border-t border-antiqueGold/25 pt-6">
+      <p class="text-xs font-semibold tracking-[0.2em] uppercase text-antiqueGold mb-3.5">
+        Sebentuk Tanda Bakti untuk Guru
+      </p>
+      <p class="text-base leading-relaxed text-champagne/95 font-serif italic mb-4">
+        "Karya sederhana ini saya persembahkan sebagai tanda cinta, rasa syukur, dan takzim kepada seluruh Bapak/Ibu Guru yang telah mendidik dan membimbing saya. Jazakumullahu khairan katsiran. Semoga Allah SWT senantiasa melimpahkan kesehatan, keberkahan usia, dan kemuliaan bagi seluruh guru tercinta."
+      </p>
+      <p class="text-xs tracking-wider text-antiqueGold font-semibold leading-relaxed">
+        — Tamam Ainun Naim<br>
+        <span class="font-normal text-champagne/80">Alumni MTs Ibadurrahman Lulusan 2024</span>
+      </p>
+    </div>
+  </footer>
+  <!-- ==================== BOTTOM NAVIGATION BAR (KHUSUS HP) ==================== -->
+  <nav class="sm:hidden fixed bottom-0 inset-x-0 z-30 bg-burgundyDeep/95 border-t border-antiqueGold/25 backdrop-blur-md px-2 py-2">
+    <div class="grid grid-cols-5 gap-1 text-center">
+      <a href="#jadwal" class="flex flex-col items-center justify-center py-1 text-stone-300 hover:text-white transition-colors">
+        <i data-lucide="calendar" class="w-4 h-4 mb-0.5 text-roseSoft"></i>
+        <span class="text-[10px] font-medium">Jadwal</span>
+      </a>
+      <a href="#rundown" class="flex flex-col items-center justify-center py-1 text-stone-300 hover:text-white transition-colors">
+        <i data-lucide="clock" class="w-4 h-4 mb-0.5 text-roseSoft"></i>
+        <span class="text-[10px] font-medium">Acara</span>
+      </a>
+      <a href="#galeri" class="flex flex-col items-center justify-center py-1 text-stone-300 hover:text-white transition-colors">
+        <i data-lucide="image" class="w-4 h-4 mb-0.5 text-roseSoft"></i>
+        <span class="text-[10px] font-medium">Galeri</span>
+      </a>
+      <a href="#lokasi" class="flex flex-col items-center justify-center py-1 text-stone-300 hover:text-white transition-colors">
+        <i data-lucide="map-pin" class="w-4 h-4 mb-0.5 text-roseSoft"></i>
+        <span class="text-[10px] font-medium">Lokasi</span>
+      </a>
+      <button onclick="shareToWhatsApp()" aria-label="Bagikan ke WhatsApp" class="flex flex-col items-center justify-center py-1 text-emerald-300 hover:text-emerald-200 transition-colors">
+        <svg class="w-4 h-4 mb-0.5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.52 3.48A11.86 11.86 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.74 1.46h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.41zM12.08 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 0 1 2.89 7c0 5.46-4.44 9.89-9.88 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+        </svg>
+        <span class="text-[10px] font-medium">Bagikan</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==================== MODAL LIGHTBOX GALERI ==================== -->
+  <div id="lightbox-modal" onclick="closeLightbox(event)" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/90 backdrop-blur-md">
+    <div class="relative max-w-2xl w-full bg-burgundyCard border border-antiqueGold/40 rounded-2xl overflow-hidden shadow-2xl">
+      <button onclick="closeLightbox()" aria-label="Tutup Foto" class="absolute top-3 right-3 z-10 w-9 h-9 rounded-full bg-burgundyDeep/85 hover:bg-burgundyDeep text-white border border-antiqueGold/35 flex items-center justify-center transition">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+      <img id="lightbox-img" src="" alt="Preview Galeri" class="w-full max-h-[72vh] object-contain bg-burgundyDeep">
+      <div class="p-4 text-center border-t border-antiqueGold/20">
+        <p id="lightbox-caption" class="text-xs sm:text-sm font-semibold text-champagne"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notifikasi -->
+  <div id="toast-notif" class="fixed bottom-20 sm:bottom-8 left-1/2 -translate-x-1/2 z-50 hidden bg-champagne text-burgundyDeep text-xs font-bold px-4 py-2.5 rounded-full shadow-2xl border border-antiqueGold whitespace-nowrap">
+    Nuansa Tema Diperbarui
+  </div>
+
+  <!-- TOMBOL MELAYANG PENGUBAH TEMA (DRAGGABLE + SNAP-TO-EDGE) -->
+  <button id="floating-theme-btn" aria-label="Geser atau Ketuk untuk Ganti Tema" title="Ketuk: Ganti Warna • Geser: Pindah Posisi"
+    class="fixed left-3 top-1/2 -translate-y-1/2 z-40 w-10 h-10 rounded-full bg-burgundyCard/95 border-2 border-antiqueGold text-champagne shadow-[0_8px_25px_rgba(0,0,0,0.65)] flex items-center justify-center opacity-50 hover:opacity-100 transition-opacity duration-300 touch-none cursor-grab active:cursor-grabbing backdrop-blur-md">
+    <i data-lucide="palette" class="w-4 h-4 pointer-events-none"></i>
+  </button>
+  <script>
+    // 1. Inisialisasi Ikon Lucide
+    lucide.createIcons();
+
+    // =========================================================
+    // 2. BUMBU RAHASIA: WEB AUDIO CHIME (SUARA KLIK KRISTAL HALUS)
+    // =========================================================
+    function playSoftChime() {
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        const ctx = new AudioCtx();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(880, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(1318.5, ctx.currentTime + 0.14);
+        gain.gain.setValueAtTime(0.05, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 0.28);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        osc.stop(ctx.currentTime + 0.28);
+      } catch (e) {}
+    }
+
+    // =========================================================
+    // 3. TIRAI TERBELAH, EQUALIZER MUSIK & ROYAL GOLD CONFETTI
+    // =========================================================
+    const bgMusic = document.getElementById('bg-music');
+    const eqContainer = document.getElementById('eq-container');
+    const musicStatusText = document.getElementById('music-status-text');
+    let isPlaying = false;
+
+    function fireRoyalConfetti() {
+      if (typeof confetti !== 'function') return;
+      const paletteMap = {
+        burgundy: ['#D4AF37', '#F7E7CE', '#FB7185', '#FDE68A'],
+        navy: ['#CBD5E1', '#FFFFFF', '#5B84B1', '#8FB3D9'],
+        emerald: ['#E6C68A', '#FAF0DC', '#34D399', '#A7F3D0'],
+        plum: ['#E8B4B8', '#F8E8EE', '#C084FC', '#E9D5FF'],
+        obsidian: ['#E5C158', '#FFFFFF', '#9CA3AF', '#FDE68A']
+      };
+      const activeId = document.documentElement.getAttribute('data-tema') || 'burgundy';
+      const colors = paletteMap[activeId] || paletteMap.burgundy;
+
+      // Tembakan kelopak emas dari tengah & sisi layar saat tirai terbuka
+      confetti({
+        particleCount: 55,
+        angle: 60,
+        spread: 60,
+        origin: { x: 0, y: 0.65 },
+        colors: colors
+      });
+      confetti({
+        particleCount: 55,
+        angle: 120,
+        spread: 60,
+        origin: { x: 1, y: 0.65 },
+        colors: colors
+      });
+    }
+
+    function setMusicVisual(playing) {
+      if (playing) {
+        eqContainer.classList.add('eq-playing');
+        musicStatusText.textContent = 'Aktif';
+      } else {
+        eqContainer.classList.remove('eq-playing');
+        musicStatusText.textContent = 'Musik';
+      }
+    }
+
+    function openInvitation() {
+      const cover = document.getElementById('cover-gate');
+      const body = document.getElementById('main-body');
+      cover.classList.add('opened');
+      body.classList.remove('overflow-hidden');
+
+      bgMusic.play().then(() => {
+        isPlaying = true;
+        setMusicVisual(true);
+      }).catch(() => {
+        isPlaying = false;
+        setMusicVisual(false);
+      });
+
+      setTimeout(fireRoyalConfetti, 350);
+      setTimeout(() => { cover.style.display = 'none'; }, 1150);
+    }
+
+    function toggleMusic() {
+      if (isPlaying) {
+        bgMusic.pause();
+        isPlaying = false;
+        setMusicVisual(false);
+        showToast('Musik latar dijeda');
+      } else {
+        bgMusic.play().then(() => {
+          isPlaying = true;
+          setMusicVisual(true);
+          showToast('Musik latar diputar');
+        }).catch(() => {
+          showToast('File audio musik-mas.mp3 belum diisi');
+        });
+      }
+    }
+
+    // =========================================================
+    // 4. BUMBU RAHASIA: IKRAR & PESAN PURNA SISWA (SLIDER)
+    // =========================================================
+    const quotesList = [
+      {
+        text: '"Melangkah keluar dari gerbang MAS Ibadurrahman bukanlah akhir perjalanan, melainkan awal pengabdian nyata kami bagi agama, bangsa, dan umat."',
+        author: '— Perwakilan Purna Siswa Kelas XII MAS Ibadurrahman'
+      },
+      {
+        text: '"Setiap ilmu dan nasihat yang Bapak/Ibu Guru tanamkan akan menjadi kompas moral kami dalam menapaki bangku kuliah dan kehidupan bermasyarakat."',
+        author: '— Angkatan Purna Siswa TA 2026/2027'
+      },
+      {
+        text: '"Semoga almamater tercinta MAS Ibadurrahman senantiasa melahirkan generasi berilmu amaliah dan berakhlakul karimah."',
+        author: '— Panitia Purna Siswa & Pentas Seni MAS'
+      }
+    ];
+
+    let quoteIndex = 0;
+    const quoteBox = document.getElementById('quote-box');
+    const quoteText = document.getElementById('quote-text');
+    const quoteAuthor = document.getElementById('quote-author');
+    const quoteDots = document.getElementById('quote-dots').children;
+
+    function renderQuote(idx) {
+      quoteBox.style.opacity = '0';
+      setTimeout(() => {
+        quoteText.textContent = quotesList[idx].text;
+        quoteAuthor.textContent = quotesList[idx].author;
+        for (let i = 0; i < quoteDots.length; i++) {
+          quoteDots[i].className = i === idx
+            ? 'w-4 h-1.5 rounded-full bg-antiqueGold transition-all'
+            : 'w-1.5 h-1.5 rounded-full bg-antiqueGold/30 transition-all';
+        }
+        quoteBox.style.opacity = '1';
+      }, 220);
+    }
+
+    function changeQuote(step) {
+      quoteIndex = (quoteIndex + step + quotesList.length) % quotesList.length;
+      renderQuote(quoteIndex);
+    }
+    setInterval(() => changeQuote(1), 6500);
+
+    // =========================================================
+    // 5. TOP READING PROGRESS BAR, SCROLL REVEAL & LIGHTBOX
+    // =========================================================
+    const progressBar = document.getElementById('reading-progress');
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      progressBar.style.width = `${Math.min(100, Math.max(0, progress))}%`;
+    }, { passive: true });
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal-section').forEach(el => revealObserver.observe(el));
+
+    function openLightbox(cardEl) {
+      const img = cardEl.querySelector('img');
+      const caption = cardEl.querySelector('p');
+      if (!img) return;
+      document.getElementById('lightbox-img').src = img.src;
+      document.getElementById('lightbox-caption').textContent = caption ? caption.textContent : '';
+      const modal = document.getElementById('lightbox-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeLightbox(e) {
+      if (e && e.target !== e.currentTarget) return;
+      const modal = document.getElementById('lightbox-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+    // =========================================================
+    // 6. SISTEM 5 TEMA DINAMIS & TOMBOL GESER (SNAP-TO-EDGE)
+    // =========================================================
+    const themes = [
+      { id: 'burgundy', label: 'Royal Burgundy (Khas MAS)' },
+      { id: 'navy', label: 'Royal Navy & Silver' },
+      { id: 'emerald', label: 'Emerald Sage (Madrasah)' },
+      { id: 'plum', label: 'Midnight Plum (Artistik)' },
+      { id: 'obsidian', label: 'Obsidian Gold (Gala Malam)' }
+    ];
+
+    const themeBtn = document.getElementById('floating-theme-btn');
+    let currentThemeId = document.documentElement.getAttribute('data-tema') || 'burgundy';
+    let currentThemeIndex = Math.max(0, themes.findIndex(t => t.id === currentThemeId));
+    let idleTimer, toastTimer;
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast-notif');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.add('hidden'), 2500);
+    }
+
+    function resetBtnIdleTimer() {
+      themeBtn.classList.remove('opacity-50');
+      themeBtn.classList.add('opacity-100');
+      clearTimeout(idleTimer);
+      idleTimer = setTimeout(() => {
+        themeBtn.classList.remove('opacity-100');
+        themeBtn.classList.add('opacity-50');
+      }, 2500);
+    }
+
+    function cycleTheme() {
+      currentThemeIndex = (currentThemeIndex + 1) % themes.length;
+      const nextTheme = themes[currentThemeIndex];
+      document.documentElement.setAttribute('data-tema', nextTheme.id);
+      localStorage.setItem('ypi_selected_theme', nextTheme.id);
+      playSoftChime();
+      showToast(`Tema: ${nextTheme.label}`);
+      resetBtnIdleTimer();
+    }
+
+    const savedPos = JSON.parse(localStorage.getItem('ypi_theme_btn_pos') || 'null');
+    if (savedPos && typeof savedPos.top === 'number') {
+      const safeTop = Math.max(68, Math.min(savedPos.top, window.innerHeight - 110));
+      themeBtn.style.top = safeTop + 'px';
+      themeBtn.style.transform = 'none';
+      if (savedPos.side === 'right') {
+        themeBtn.style.left = 'auto';
+        themeBtn.style.right = '12px';
+      } else {
+        themeBtn.style.right = 'auto';
+        themeBtn.style.left = '12px';
+      }
+    }
+
+    let isDragging = false, hasMoved = false, offsetX = 0, offsetY = 0, curX = 0, curY = 0;
+
+    function onDragStart(e) {
+      isDragging = true;
+      hasMoved = false;
+      resetBtnIdleTimer();
+      themeBtn.style.transition = 'opacity 0.3s ease';
+      const clientX = e.type.includes('mouse') ? e.clientX : e.touches[0].clientX;
+      const clientY = e.type.includes('mouse') ? e.clientY : e.touches[0].clientY;
+      const rect = themeBtn.getBoundingClientRect();
+      offsetX = clientX - rect.left;
+      offsetY = clientY - rect.top;
+    }
+
+    function onDragMove(e) {
+      if (!isDragging) return;
+      const clientX = e.type.includes('mouse') ? e.clientX : e.touches[0].clientX;
+      const clientY = e.type.includes('mouse') ? e.clientY : e.touches[0].clientY;
+      curX = Math.max(8, Math.min(clientX - offsetX, window.innerWidth - themeBtn.offsetWidth - 8));
+      curY = Math.max(60, Math.min(clientY - offsetY, window.innerHeight - themeBtn.offsetHeight - 8));
+      hasMoved = true;
+      themeBtn.style.left = curX + 'px';
+      themeBtn.style.top = curY + 'px';
+      themeBtn.style.right = 'auto';
+      themeBtn.style.transform = 'none';
+    }
+
+    function onDragEnd() {
+      if (!isDragging) return;
+      isDragging = false;
+      if (hasMoved) {
+        themeBtn.style.transition = 'all 0.35s cubic-bezier(0.22, 1, 0.36, 1)';
+        const side = (curX + themeBtn.offsetWidth / 2) < (window.innerWidth / 2) ? 'left' : 'right';
+        themeBtn.style.left = side === 'left' ? '12px' : (window.innerWidth - themeBtn.offsetWidth - 12) + 'px';
+        localStorage.setItem('ypi_theme_btn_pos', JSON.stringify({ side, top: curY }));
+      } else {
+        cycleTheme();
+      }
+      resetBtnIdleTimer();
+    }
+
+    themeBtn.addEventListener('touchstart', onDragStart, { passive: true });
+    window.addEventListener('touchmove', onDragMove, { passive: true });
+    window.addEventListener('touchend', onDragEnd);
+    themeBtn.addEventListener('mousedown', onDragStart);
+    window.addEventListener('mousemove', onDragMove);
+    window.addEventListener('mouseup', onDragEnd);
+
+    // =========================================================
+    // 7. COUNTDOWN, KALENDER (.ICS) & BAGIKAN WHATSAPP
+    // =========================================================
+    const cdBox = document.getElementById('countdown-box');
+    const targetDate = new Date(cdBox.getAttribute('data-target')).getTime();
+
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const distance = targetDate - now;
+      if (distance <= 0) return;
+
+      document.getElementById('cd-days').textContent = String(Math.floor(distance / (1000 * 60 * 60 * 24))).padStart(2, '0');
+      document.getElementById('cd-hours').textContent = String(Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60))).padStart(2, '0');
+      document.getElementById('cd-minutes').textContent = String(Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60))).padStart(2, '0');
+      document.getElementById('cd-seconds').textContent = String(Math.floor((distance % (1000 * 60)) / 1000)).padStart(2, '0');
+    }
+    setInterval(updateCountdown, 1000);
+    updateCountdown();
+
+    function downloadCalendar() {
+      const icsContent = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//MAS Ibadurrahman//Purna Siswa & Pentas Seni//ID',
+        'BEGIN:VEVENT',
+        'DTSTART:20270619T010000Z',
+        'DTEND:20270619T080000Z',
+        'SUMMARY:Purna Siswa Kelas XII & Pentas Seni - MAS Ibadurrahman',
+        'DESCRIPTION:Purna Siswa Kelas XII & Pentas Seni TA 2026/2027 MAS Ibadurrahman - Menyongsong Masa Depan dengan Ilmu, Iman dan Pengabdian.',
+        'LOCATION:Lapangan Yayasan Pendidikan Ibadurrahman Cihateup, Kp. Cihateup RT.004/RW.003, Desa Sukanagalih, Kec. Rajapolah, Kab. Tasikmalaya',
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+
+      const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.setAttribute('download', 'Purna-Siswa-MAS-Ibadurrahman.ics');
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      showToast('Jadwal MAS berhasil diunduh ke kalender!');
+    }
+
+    function shareToWhatsApp() {
+      const pageUrl = window.location.href.split('#')[0];
+      const text = `Assalamu'alaikum Wr. Wb.\n\nDengan hormat, kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri acara *Purna Siswa Kelas XII & Pentas Seni TA 2026/2027 MAS Ibadurrahman*.\n\n📅 Sabtu, 19 Juni 2027\n⏰ Pukul 08.00 WIB – Selesai\n📍 Lapangan Yayasan Pendidikan Ibadurrahman Cihateup, Rajapolah\n\nInfo lengkap & lokasi acara:\n${pageUrl}\n\nWassalamu'alaikum Wr. Wb.`;
+      window.open(`https://wa.me{encodeURIComponent(text)}`, '_blank');
+    }
+    // =========================================================
+    // 8. BUMBU RAHASIA: BARA EMAS & BINTANG JATUH (ROYAL CANVAS)
+    // =========================================================
+    const canvas = document.getElementById('royal-canvas');
+    const ctx = canvas.getContext('2d');
+    let embers = [];
+    let shootingStar = null;
+    let pointer = { x: -9999, y: -9999 };
+
+    window.addEventListener('mousemove', e => {
+      pointer.x = e.clientX;
+      pointer.y = e.clientY;
+    }, { passive: true });
+
+    window.addEventListener('touchmove', e => {
+      if (e.touches.length > 0) {
+        pointer.x = e.touches[0].clientX;
+        pointer.y = e.touches[0].clientY;
+      }
+    }, { passive: true });
+
+    function resizeRoyalCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeRoyalCanvas);
+    resizeRoyalCanvas();
+
+    class GoldEmber {
+      constructor() {
+        this.reset(true);
+      }
+      reset(initial = false) {
+        this.x = Math.random() * canvas.width;
+        this.y = initial ? Math.random() * canvas.height : canvas.height + 15;
+        this.size = Math.random() * 2.3 + 0.7;
+        this.speedY = -(Math.random() * 0.4 + 0.14);
+        this.drift = (Math.random() - 0.5) * 0.3;
+        this.phase = Math.random() * Math.PI * 2;
+      }
+      update() {
+        this.phase += 0.025;
+        this.x += this.drift + Math.sin(this.phase) * 0.2;
+        this.y += this.speedY;
+
+        const dx = this.x - pointer.x;
+        const dy = this.y - pointer.y;
+        const dist = Math.sqrt(dx * dx + dy * dy);
+        if (dist < 95) {
+          const force = (95 - dist) / 95;
+          this.x += (dx / dist) * force * 1.4;
+          this.y += (dy / dist) * force * 1.4;
+        }
+
+        if (this.y < -15) this.reset(false);
+      }
+      draw(rgb) {
+        const alpha = 0.25 + Math.abs(Math.sin(this.phase)) * 0.6;
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(${rgb}, ${alpha})`;
+        ctx.fill();
+      }
+    }
+
+    function spawnShootingStar() {
+      if (shootingStar || Math.random() > 0.008) return;
+      shootingStar = {
+        x: Math.random() * (canvas.width * 0.8),
+        y: Math.random() * (canvas.height * 0.35),
+        len: Math.random() * 80 + 50,
+        speed: Math.random() * 6 + 7,
+        alpha: 1
+      };
+    }
+
+    const emberCount = window.innerWidth < 768 ? 30 : 60;
+    for (let i = 0; i < emberCount; i++) embers.push(new GoldEmber());
+
+    function renderRoyalScene() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      const rgb = getComputedStyle(document.documentElement)
+        .getPropertyValue('--ember-rgb').trim() || '212, 175, 55';
+
+      embers.forEach(e => {
+        e.update();
+        e.draw(rgb);
+      });
+
+      spawnShootingStar();
+      if (shootingStar) {
+        const grad = ctx.createLinearGradient(
+          shootingStar.x,
+          shootingStar.y,
+          shootingStar.x - shootingStar.len,
+          shootingStar.y - shootingStar.len * 0.45
+        );
+        grad.addColorStop(0, `rgba(${rgb}, ${shootingStar.alpha})`);
+        grad.addColorStop(1, `rgba(${rgb}, 0)`);
+
+        ctx.strokeStyle = grad;
+        ctx.lineWidth = 1.6;
+        ctx.beginPath();
+        ctx.moveTo(shootingStar.x, shootingStar.y);
+        ctx.lineTo(shootingStar.x - shootingStar.len, shootingStar.y - shootingStar.len * 0.45);
+        ctx.stroke();
+
+        shootingStar.x += shootingStar.speed;
+        shootingStar.y += shootingStar.speed * 0.45;
+        shootingStar.alpha -= 0.022;
+        if (shootingStar.alpha <= 0) shootingStar = null;
+      }
+
+      requestAnimationFrame(renderRoyalScene);
+    }
+    renderRoyalScene();
+  </script>
+</body>
+</html>
